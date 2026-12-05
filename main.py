@@ -33,11 +33,35 @@ class State:
 
 # distances are a rough estimate
 starting_trails = [
+     # Right in Newark
+    Trail("James F. Hall Trail", 1, 0.1, 1.8, []),
+    Trail("Pomeroy and Newark Rail Trail", 1, 0.1, 1.5, []),
+    Trail("Rittenhouse Park", 1, 0.3, 1.5, []),
+
+    # Close to campus
     Trail("White Clay Creek State Park", 3, 0.3, 3.0, []),
     Trail("Middle Run Valley", 3, 0.5, 4.0, []),
     Trail("Iron Hill Park", 3, 0.5, 3.5, []),
+    Trail("Judge Morris Estate Trails", 4, 0.4, 3.0, []),
+    Trail("Carpenter Recreation Area Loop", 4, 0.3, 2.5, []),
+    Trail("White Clay Creek Preserve", 6, 0.4, 4.0, []),
+    Trail("Glasgow Park", 6, 0.1, 2.0, []),
+
+    # Worth the drive
+    Trail("Fair Hill NRMA", 8, 0.6, 6.0, []),
+    Trail("Ashland Nature Center", 9, 0.3, 2.5, []),
     Trail("Lums Pond State Park", 10, 0.3, 6.0, []),
-    Trail("Brandywine Creek State Park", 20, 0.8, 5.0, [])]
+    Trail("Michael Castle Trail (C&D Canal)", 12, 0.2, 8.0, []),
+    Trail("Alapocas Run State Park", 17, 0.5, 3.0, []),
+    Trail("Brandywine Creek State Park", 20, 0.8, 5.0, []),
+    Trail("Bellevue State Park", 20, 0.2, 3.0, []),
+    Trail("Elk Neck State Park", 22, 0.6, 4.5, [])
+]
+
+DRIVE_OPTIONS = ["5", "10", "25"]
+DIFFICULTY_OPTIONS = ["0.0", "0.1", "0.2", "0.3", "0.4", "0.5",
+                      "0.6", "0.7", "0.8", "0.9", "1.0"]
+
 
 #add more trails later
 DRIVE_OPTIONS = ["5", "10", "25"]
